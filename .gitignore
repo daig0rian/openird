@@ -115,3 +115,9 @@ tools/yb1-fifodrain/.tmp_versions/
 tools/subcpu-monitor/monitor.o
 tools/subcpu-monitor/monitor.elf
 tools/subcpu-monitor/monitor.bin
+tools/subcpu-monitor/proxy.o
+tools/subcpu-monitor/proxy.elf
+tools/subcpu-monitor/proxy.bin
+tools/subcpu-monitor/cmd-syscall.o
+tools/subcpu-monitor/subcpu-cmd.o
+tools/subcpu-monitor/subcpu-cmd
