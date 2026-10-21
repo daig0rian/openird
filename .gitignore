@@ -110,3 +110,8 @@ tools/yb1-fifodrain/Module.*
 tools/yb1-fifodrain/modules.order
 tools/yb1-fifodrain/.*.cmd
 tools/yb1-fifodrain/.tmp_versions/
+
+# subcpu-monitor build artifacts (source-only in repo)
+tools/subcpu-monitor/monitor.o
+tools/subcpu-monitor/monitor.elf
+tools/subcpu-monitor/monitor.bin
