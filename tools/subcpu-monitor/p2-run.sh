@@ -3,6 +3,11 @@
 # Preconditions: booted with the vendor bring-up skipped (flag
 # /etc/openird/no-subcpu), so the sub-CPU is still in reset.  Needs in /tmp:
 # proxy.bin, subcpu-cmd, yb1-mem.  Writes RAM only; recovery is a reboot.
+#
+# Reliability (measured 2026-10-21): the sub-CPU starts reliably only if the
+# board was RESTED before this boot -- power it OFF and wait ~60 s before ON.
+# Rapid consecutive power cycles (~10 s off) fail nearly every time (the entry
+# runs but the C main never does).  One rested cycle is enough.
 MEM=/tmp/yb1-mem
 BIN=/tmp/proxy.bin
 CMD=/tmp/subcpu-cmd
